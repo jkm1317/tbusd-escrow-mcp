@@ -1,0 +1,37 @@
+{
+  "name": "@tbusd/escrow-mcp",
+  "version": "1.0.1",
+  "description": "Escrow payment API for AI agents - trustless crypto payments via MCP protocol",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "tbusd-escrow-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "escrow",
+    "escrow-api",
+    "trustless",
+    "crypto",
+    "payments",
+    "payment-api",
+    "ai-agents",
+    "autonomous",
+    "agent",
+    "programmatic",
+    "api",
+    "stablecoin",
+    "tbusd",
+    "base",
+    "ethereum"
+  ],
+  "author": "TBUSD",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ethers": "^6.9.0"
+  }
+}
